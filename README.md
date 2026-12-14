@@ -1,0 +1,1 @@
+# Sistema-Embebido-Monitoreo-Vibraciones
